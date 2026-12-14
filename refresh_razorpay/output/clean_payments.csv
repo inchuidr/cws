@@ -1,0 +1,9 @@
+payment_id,payment_date,amount,currency,status,payment_method,programme,campaign_tag,is_recurring
+pay_SIM000001,2026-11-01,2500.00,INR,captured,card,Wildlife,giving-tuesday,false
+pay_SIM000002,2026-11-02,300.00,INR,captured,upi,General,monthly-circle,true
+pay_SIM000003,2026-11-03,5000.00,INR,captured,netbanking,Wildlife,giving-tuesday,false
+pay_SIM000004,2026-11-04,750.00,INR,captured,wallet,General,newsletter-nov,false
+pay_SIM000005,2026-11-05,1500.00,INR,refunded,upi,General,year-end,false
+pay_SIM000006,2026-11-06,400.00,INR,failed,card,General,untagged,false
+pay_SIM000007,2026-11-07,1200.00,INR,captured,upi,Wildlife,year-end,false
+pay_SIM000008,2026-11-08,900.00,INR,captured,upi,General,monthly-circle,true

@@ -1,0 +1,12 @@
+{
+  "source": "SIMULATED EMBEDDED SAMPLE",
+  "refresh_time": "2026-12-13T21:13:44+05:30",
+  "data_status": "SIMULATED",
+  "rows_read": 8,
+  "rows_accepted": 8,
+  "rows_rejected": 0,
+  "new_rows_added": 0,
+  "total_rows_stored": 8,
+  "warnings": [],
+  "note": "No live Razorpay API connection is performed by this script."
+}
